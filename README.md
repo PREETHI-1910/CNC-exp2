@@ -84,7 +84,7 @@ You can also check connectivity between the PCs on different networks to ensure 
 •	Similarly, you can ping between other PCs (e.g., from PC2 to PC5) to verify network connective
  
 # OUTPUT
-<img width="1600" height="965" alt="WhatsApp Image 2026-12-09 at 11 08 51 AM" src="https://github.com/user-attachments/assets/fb21b052-de31-4315-94f0-fd87b599acc0" />
+<img width="877" height="888" alt="bdf57ca7-8d1e-44d2-89af-2307a54f3dd6" src="https://github.com/user-attachments/assets/8593f467-7b1a-4782-81ac-8e87392fc4a3" />
 
 
 
@@ -123,7 +123,7 @@ STEP 10: Verify the connectivity between PC Terminals in different networks usin
 STEP 11: Check the routing table in Delhi router and Chennai router using show ip route command
 
 # OUTPUT
-<img width="1600" height="1158" alt="WhatsApp Image 2026-12-09 at 11 05 10 AM" src="https://github.com/user-attachments/assets/1cecc896-ad05-4f74-b06a-5175baffa969" />
+<img width="1600" height="873" alt="3e72370e-5eb6-4f97-ae63-96071ce59489" src="https://github.com/user-attachments/assets/2e2a74d2-fdd0-462b-8718-d2968a006b1e" />
 
 
 
